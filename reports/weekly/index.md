@@ -7,48 +7,48 @@ title: Weekly SEO Report
 
 ## Executive Summary
 
-Search clicks changed by -6.2% WoW (30 vs 32). Impressions changed by -2.9% WoW (730 vs 752). CTR is 4.1% (-0.1pt WoW). Avg position is 26.24 (-5.73 WoW). Top gaining query: "自衛隊 公務員" (+1 clicks). Top losing query: "カオサン通り 夜遊び" (-2 clicks). GA4 sessions changed by -11.6% WoW (336 vs 380). Top traffic channel: Organic Search.
+Search clicks changed by 8.9% WoW (49 vs 45). Impressions changed by -15.1% WoW (846 vs 997). CTR is 5.8% (+1.3pt WoW). Avg position is 20.74 (-2.56 WoW). Top gaining query: "カオサン通り 風俗" (+5 clicks). Top losing query: "カオサン通り ゴーゴーバー" (-4 clicks). GA4 sessions changed by -24.7% WoW (253 vs 336). Top traffic channel: Organic Search.
 
-- Current: **2026-11-16 → 2026-11-22**
-- Previous: **2026-11-09 → 2026-11-15**
-- Generated: 2026-11-23 01:33 UTC
+- Current: **2026-11-23 → 2026-11-29**
+- Previous: **2026-11-16 → 2026-11-22**
+- Generated: 2026-11-30 02:38 UTC
 
 ## Google Search Console – Top Queries (WoW)
-| query                |   clicks |   clicks_prev |   clicks_delta | clicks_pct   |   impressions | ctr   |   position |
-|:---------------------|---------:|--------------:|---------------:|:-------------|--------------:|:------|-----------:|
-| カオサン通り ゴーゴーバー        |        8 |             8 |              0 | 0.0%         |            10 | 80.0% |       1.1  |
-| カオサン通り 夜遊び           |        5 |             7 |             -2 | -28.6%       |            38 | 13.2% |       3.21 |
-| カオサン通り 風俗            |        3 |             2 |              1 | 50.0%        |            11 | 27.3% |       1.36 |
-| 自衛隊から消防士             |        1 |             1 |              0 | 0.0%         |            22 | 4.5%  |       5.18 |
-| 自衛隊 公務員              |        1 |             0 |              1 | —            |            16 | 6.2%  |       1.75 |
-| ワットポー 時間             |        1 |             1 |              0 | 0.0%         |            15 | 6.7%  |       5.33 |
-| オペラハウス プロジェクションマッピング |        1 |             0 |              1 | —            |            12 | 8.3%  |       2.67 |
-| 自衛隊 早期退職 40代         |        1 |             0 |              1 | —            |             8 | 12.5% |       2.25 |
-| シドニー国際空港 お土産         |        1 |             0 |              1 | —            |             7 | 14.3% |       6.71 |
-| シドニー空港 お土産           |        1 |             0 |              1 | —            |             7 | 14.3% |       9.29 |
-| 警察官と自衛官 どっち がいい      |        1 |             2 |             -1 | -50.0%       |             5 | 20.0% |       5.8  |
-| インドネシア atm キャッシング    |        1 |             0 |              1 | —            |             4 | 25.0% |       7.25 |
-| オカダマニラ カジノ           |        1 |             0 |              1 | —            |             4 | 25.0% |      23    |
-| 確定申告 海外から etax       |        1 |             0 |              1 | —            |             3 | 33.3% |      10.33 |
-| 47都道府県 旅行 制覇         |        1 |             0 |              1 | —            |             2 | 50.0% |      21    |
-| ワットポー 入場時間           |        1 |             0 |              1 | —            |             2 | 50.0% |       4    |
-| 台湾 淡水グルメ             |        1 |             0 |              1 | —            |             2 | 50.0% |       8    |
-| ai クローラー             |        0 |             0 |              0 | —            |            41 | 0.0%  |      48.85 |
-| seo サイト構造            |        0 |             0 |              0 | —            |            11 | 0.0%  |      37.64 |
-| ウブド観光モデルコース          |        0 |             0 |              0 | —            |            10 | 0.0%  |       9.3  |
+| query                |   clicks |   clicks_prev |   clicks_delta | clicks_pct   |   impressions | ctr    |   position |
+|:---------------------|---------:|--------------:|---------------:|:-------------|--------------:|:-------|-----------:|
+| カオサン通り 夜遊び           |        9 |             8 |              1 | 12.5%        |            41 | 22.0%  |       3.05 |
+| カオサン通り 風俗            |        8 |             3 |              5 | 166.7%       |            11 | 72.7%  |       1.45 |
+| カオサン通り ゴーゴーバー        |        7 |            11 |             -4 | -36.4%       |            16 | 43.8%  |       1.31 |
+| カオサン 風俗              |        3 |             0 |              3 | —            |             4 | 75.0%  |       1.5  |
+| ワットポー 入場料            |        2 |             0 |              2 | —            |            54 | 3.7%   |       9.93 |
+| 自衛隊 給料 安 すぎ          |        2 |             0 |              2 | —            |            36 | 5.6%   |       4.42 |
+| 自衛官から警察官             |        2 |             0 |              2 | —            |             9 | 22.2%  |       5.22 |
+| ワットポー 営業時間           |        1 |             1 |              0 | 0.0%         |            46 | 2.2%   |       8.83 |
+| 自衛隊から警察              |        1 |             1 |              0 | 0.0%         |            26 | 3.8%   |       4.77 |
+| ワットポー 時間             |        1 |             2 |             -1 | -50.0%       |            16 | 6.2%   |       5.12 |
+| オカダマニラ カジノ やり方       |        1 |             1 |              0 | 0.0%         |             6 | 16.7%  |       2.17 |
+| オペラハウス プロジェクションマッピング |        1 |             1 |              0 | 0.0%         |             6 | 16.7%  |       1.33 |
+| ミュンヘン 観光 冬           |        1 |             0 |              1 | —            |             6 | 16.7%  |       3.67 |
+| ゴーゴーバー 遊び方           |        1 |             0 |              1 | —            |             4 | 25.0%  |      10.5  |
+| カオサン通り 女             |        1 |             0 |              1 | —            |             3 | 33.3%  |       5.67 |
+| タイ ゴーゴーバー 遊び方        |        1 |             1 |              0 | 0.0%         |             2 | 50.0%  |      15    |
+| 確定申告 海外から etax       |        1 |             1 |              0 | 0.0%         |             2 | 50.0%  |       5    |
+| 自衛隊 辞める人 続出          |        1 |             0 |              1 | —            |             2 | 50.0%  |      19    |
+| カオサン通り エロ            |        1 |             0 |              1 | —            |             1 | 100.0% |       2    |
+| バリ島 キャッシング           |        1 |             0 |              1 | —            |             1 | 100.0% |       1    |
 
 ## Google Analytics (GA4) – Sessions by Channel (WoW)
 | channel_group   |   sessions |   sessions_prev |   sessions_delta | sessions_pct   |   total_users |
 |:----------------|-----------:|----------------:|-----------------:|:---------------|--------------:|
-| Organic Search  |        197 |             148 |               49 | 33.1%          |           168 |
-| Direct          |        124 |             219 |              -95 | -43.4%         |           124 |
-| Referral        |          8 |               6 |                2 | 33.3%          |             8 |
-| Organic Social  |          4 |               2 |                2 | 100.0%         |             4 |
-| AI Assistant    |          3 |               4 |               -1 | -25.0%         |             3 |
+| Organic Search  |        178 |             197 |              -19 | -9.6%          |           164 |
+| Direct          |         69 |             124 |              -55 | -44.4%         |            69 |
+| Referral        |          3 |               8 |               -5 | -62.5%         |             3 |
+| AI Assistant    |          2 |               3 |               -1 | -33.3%         |             1 |
+| Organic Social  |          1 |               4 |               -3 | -75.0%         |             1 |
 
 ## Visuals
 ![Top Queries](images/top_queries.png)
 
 ## Notes / Next Actions
+- Investigate the largest click drops (Queries → Pages) and check indexability/canonical/internal-link changes.
 - New queries appeared WoW—map them to landing pages and expand content clusters to capture more long-tail demand.
-- Organic Search sessions grew WoW—double down on winning pages (refresh content + add internal links).
